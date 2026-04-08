@@ -1,0 +1,43 @@
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+*.app
+
+# Build output
+*.dSYM/
+*.su
+
+# Dependencies
+/usr/local/lib/allegro*
+
+# Executables
+rpg_game
+rpg_game.exe
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
